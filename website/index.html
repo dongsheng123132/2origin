@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>2Origin Protocol — From Shadow to Origin</title>
-<meta name="description" content="2Origin Protocol (本象协议): a persistent object-representation layer for AI. Save the origin, project on demand. Every state change is a verifiable transaction.">
-<link rel="stylesheet" href="assets/style.css">
+<title>2Origin 本象协议 — 从影子回到本源</title>
+<meta name="description" content="2Origin 本象协议：面向 AI 的持久对象表示层。一源万影，保存本象，按需投影。AI 只提交语义事务，确定性编译器校验后才落地，每个字段都能回答「凭什么」。">
+<link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111113'/%3E%3Ccircle cx='22' cy='10' r='5' fill='%23c9a227'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://2origin.org/">
+<link rel="canonical" href="https://2origin.org/zh/">
 <link rel="alternate" hreflang="en" href="https://2origin.org/">
 <link rel="alternate" hreflang="zh-CN" href="https://2origin.org/zh/">
 <link rel="alternate" hreflang="x-default" href="https://2origin.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="2Origin">
-<meta property="og:title" content="2Origin Protocol — From Shadow to Origin">
-<meta property="og:description" content="2Origin Protocol (本象协议): a persistent object-representation layer for AI. Save the origin, project on demand. Every state change is a verifiable transaction.">
-<meta property="og:url" content="https://2origin.org/">
+<meta property="og:title" content="2Origin 本象协议 — 从影子回到本源">
+<meta property="og:description" content="2Origin 本象协议：面向 AI 的持久对象表示层。一源万影，保存本象，按需投影。AI 只提交语义事务，确定性编译器校验后才落地，每个字段都能回答「凭什么」。">
+<meta property="og:url" content="https://2origin.org/zh/">
 <meta property="og:image" content="https://2origin.org/assets/ai-computer-motherboard.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="2Origin 博客" href="https://2origin.org/rss.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://2origin.org/#website", "name": "2Origin", "alternateName": ["本象协议", "2Origin Protocol", "Benxiang Protocol"], "url": "https://2origin.org/", "inLanguage": "en", "dateModified": "2026-12-14", "publisher": {"@id": "https://2origin.org/#org"}}, {"@type": "Organization", "@id": "https://2origin.org/#org", "name": "2Origin", "alternateName": ["本象协议", "Benxiang"], "url": "https://2origin.org", "logo": "https://2origin.org/assets/ai-computer-motherboard.png", "founder": {"@id": "https://www.hequbing.com/about#person"}, "sameAs": ["https://github.com/dongsheng123132/2origin"]}, {"@type": "Person", "@id": "https://www.hequbing.com/about#person", "name": "He Fangsheng", "alternateName": ["贺方升", "贺去病", "Dosen"], "url": "https://www.hequbing.com/about", "sameAs": ["https://github.com/dongsheng123132", "https://www.linkedin.com/in/fangsheng-he-561517202/"]}, {"@type": "SoftwareApplication", "@id": "https://2origin.org/#software", "name": "2Origin", "applicationCategory": "DeveloperApplication", "url": "https://2origin.org/", "description": "2Origin Protocol (本象协议): a persistent object-representation layer for AI. Save the origin, project on demand. Every state change is a verifiable transaction.", "dateModified": "2026-12-14", "isAccessibleForFree": true, "license": "https://www.apache.org/licenses/LICENSE-2.0", "codeRepository": "https://github.com/dongsheng123132/2origin", "author": {"@id": "https://www.hequbing.com/about#person"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://2origin.org/#website", "name": "2Origin", "alternateName": ["本象协议", "2Origin Protocol", "Benxiang Protocol"], "url": "https://2origin.org/zh/", "inLanguage": "zh-CN", "dateModified": "2026-12-14", "publisher": {"@id": "https://2origin.org/#org"}}, {"@type": "Organization", "@id": "https://2origin.org/#org", "name": "2Origin", "alternateName": ["本象协议", "Benxiang", "2Origin Protocol"], "url": "https://2origin.org", "logo": "https://2origin.org/assets/ai-computer-motherboard.png", "founder": {"@id": "https://www.hequbing.com/about#person"}, "sameAs": ["https://github.com/dongsheng123132/2origin", "https://www.linkedin.com/in/fangsheng-he-561517202/", "https://x.com/Bitplus888", "https://t.me/dsds8848", "https://www.npmjs.com/~hfshfg"], "email": "hefangsheng@gmail.com", "contactPoint": {"@type": "ContactPoint", "contactType": "developer support", "email": "hefangsheng@gmail.com"}, "areaServed": {"@type": "City", "name": "Shenzhen"}}, {"@type": "Person", "@id": "https://www.hequbing.com/about#person", "name": "He Fangsheng", "alternateName": ["贺方升", "贺去病", "Dosen"], "url": "https://www.hequbing.com/about", "sameAs": ["https://github.com/dongsheng123132", "https://www.linkedin.com/in/fangsheng-he-561517202/", "https://x.com/Bitplus888", "https://x.com/FangshengH", "https://t.me/dsds8848", "https://www.npmjs.com/~hfshfg", "https://www.youtube.com/channel/UC4uqOILiU0KgIDx_3vmmZ-Q"]}, {"@type": "SoftwareApplication", "@id": "https://2origin.org/#software", "name": "2Origin", "applicationCategory": "DeveloperApplication", "url": "https://2origin.org/zh/", "description": "2Origin 本象协议：面向 AI 的持久对象表示层。一源万影，保存本象，按需投影。AI 只提交语义事务，确定性编译器校验后才落地，每个字段都能回答「凭什么」。", "dateModified": "2026-12-14", "isAccessibleForFree": true, "license": "https://www.apache.org/licenses/LICENSE-2.0", "codeRepository": "https://github.com/dongsheng123132/2origin", "author": {"@id": "https://www.hequbing.com/about#person"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}]}</script>
 </head>
 <body>
 
@@ -30,141 +30,141 @@
       <span>2Origin</span><span class="zh-name">本象协议</span>
     </a>
     <div class="nav-links">
-      <a href="zh/computer.html" class="hide-sm">AI Computer <span lang="zh">中文</span></a>
-      <a href="manifesto.html" class="hide-sm">Manifesto</a>
-      <a href="solutions.html" class="hide-sm">Solutions</a>
-      <a href="cases.html" class="hide-sm">Cases</a>
-      <a href="challenge.html" class="hide-sm">The Challenge</a>
-      <a href="zh/blog/cad-ai-audit.html" class="hide-sm">Blog <span style="opacity:.6">(中文)</span></a>
+      <a href="computer.html" class="hide-sm">AI 计算机</a>
+      <a href="manifesto.html" class="hide-sm">宣言</a>
+      <a href="solutions.html" class="hide-sm">解决方案</a>
+      <a href="cases.html" class="hide-sm">案例</a>
+      <a href="showcase.html" class="hide-sm">能力展厅</a>
+      <a href="cases.html" class="hide-sm">现场试用 Demo</a>
+      <a href="challenge.html" class="hide-sm">白鼓挑战</a>
+      <a href="blog/cad-ai-audit.html" class="hide-sm">CAD 审图案例</a>
       <a href="https://github.com/dongsheng123132/2origin" class="gh" target="_blank" rel="noopener">GitHub ↗</a>
-      <a class="lang-switch" href="zh/index.html">中文</a>
+      <a class="lang-switch" href="../index.html">English</a>
     </div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="eyebrow">2Origin Protocol · Origin IR · v0.1</div>
-    <h1>From <span class="grad">Shadow</span> to Origin.</h1>
-    <p class="sub">A persistent <em>object-representation layer</em> for AI. The AI no longer edits
-    PDFs and screenshots — the shadows of shadows. It edits the origin, and the system proves the edit was correct.</p>
+    <div class="eyebrow">2Origin 协议 · Origin IR · v0.1</div>
+    <h1>从影子，回到<span class="grad">本源</span>。</h1>
+    <p class="sub">一套面向 AI 的<em>持久对象表示层</em>。AI 不再去改 PDF、改截图——那些是影子的影子——
+    它改的是本源，而系统负责证明：这次改动真的对了。</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="https://github.com/dongsheng123132/2origin" target="_blank" rel="noopener">Read the protocol</a>
-      <a class="btn btn-ghost" href="manifesto.html">The Manifesto</a>
+      <a class="btn btn-primary" href="cases.html">现场试用真实数据 Demo →</a>
+      <a class="btn btn-ghost" href="https://github.com/dongsheng123132/2origin" target="_blank" rel="noopener">读协议源码</a>
+      <a class="btn btn-ghost" href="manifesto.html">读宣言</a>
+      <a class="btn btn-ghost" href="showcase.html">看能力展厅</a>
     </div>
     <div class="hero-metrics">
-      <div class="metric"><div class="num">15.0%<em>/27.5%</em></div><div class="lbl">Traceable evidence fields · full mechanism (A3)</div></div>
-      <div class="metric"><div class="num">0%</div><div class="lbl">Traceable evidence · every prompt-only baseline</div></div>
-      <div class="metric"><div class="num">+41.3pt</div><div class="lbl">A0→A2 (one line of prompt), p=3.3×10⁻⁵</div></div>
-      <div class="metric"><div class="num">+2.5pt</div><div class="lbl">A2→A3 (full machinery), not significant</div></div>
+      <div class="metric"><div class="num">15.0%<em>/27.5%</em></div><div class="lbl">可溯源证据字段占比 · 全套机制（A3）</div></div>
+      <div class="metric"><div class="num">0%</div><div class="lbl">可溯源证据 · 所有纯提示词基线</div></div>
+      <div class="metric"><div class="num">+41.3pt</div><div class="lbl">A0→A2（只加一句提示词），p=3.3×10⁻⁵</div></div>
+      <div class="metric"><div class="num">+2.5pt</div><div class="lbl">A2→A3（全套机制），不显著</div></div>
     </div>
   </div>
 </header>
 
 <section class="section" id="ai-computer">
-  <div class="sec-kicker">2Origin AI Computer · Research prototype</div>
-  <h2 class="sec-title">From persistent objects to multi-agent work.</h2>
-  <p class="sec-lead">Explore locally verified cases: a real multi-host diagnostic task, deterministic proposal acceptance, and process handoff at a pre-write checkpoint. Each case states what has and has not been demonstrated.</p>
-  <a class="btn btn-primary" href="zh/computer.html">AI Computer &amp; cases <span lang="zh">（中文）</span> →</a>
+  <div class="sec-kicker">本源 AI 计算机 · 研究原型</div>
+  <h2 class="sec-title">从持久对象，到真实多 AI 协作。</h2>
+  <p class="sec-lead">模型是 CPU，但 CPU 从来不等于一台计算机。从熟悉的主板比喻出发，了解本象、南北桥、持久状态与动作系统如何组成整机，再看多宿主诊断、事务验收和检查点接力的真实案例。</p>
+  <a class="btn btn-primary" href="computer.html">了解本源 AI 计算机与案例 →</a>
 </section>
 
 <section class="section" id="problem">
-  <div class="sec-kicker">The disease</div>
-  <h2 class="sec-title">AI reads the shadow of a shadow<span class="zh">AI 读到的，是影子的影子</span></h2>
-  <p class="sec-lead">A real building becomes a CAD model, then a floor plan, then a PDF, then a screenshot, then OCR text.
-  Every step travels better; every step loses something. AI today is fed this seven-layer-compressed
-  <strong>projection of a projection</strong> — and we call the last shadow the source file.</p>
+  <div class="sec-kicker">病根</div>
+  <h2 class="sec-title">AI 读到的，是影子的影子<span class="zh">From shadow to shadow</span></h2>
+  <p class="sec-lead">真实建筑 → CAD 模型 → 平面图 → PDF → 截图 → OCR 文字。
+  每一步都更好传播，每一步都丢掉一些东西。AI 今天读到的，正是这种压缩了七八轮的
+  <strong>投影的投影</strong>——而我们竟然把最后那层影子当成了源文件。</p>
   <div class="grid-3">
     <div class="card">
-      <div class="tag">Perception</div>
-      <h3>AI has no eyes</h3>
-      <p>It generates Word, Excel, PPT and CAD — yet has no stable
-      open-see-locate-edit-verify loop. What it reads is screenshots of exports of summaries.</p>
+      <div class="tag">感知</div>
+      <h3>AI 没有眼睛</h3>
+      <p>它能生成 Word、Excel、PPT、CAD，却没有稳定的「打开-看见-定位-修改-复验」系统。
+      读到的往往是截图的 OCR、摘要的摘要。</p>
     </div>
     <div class="card">
-      <div class="tag">Memory</div>
-      <h3>The context explodes</h3>
-      <p>Chat history is treated as project state. The longer the chat, the closer to a full window —
-      and compressed summaries drift. State and conversation are conflated.</p>
+      <div class="tag">记忆</div>
+      <h3>上下文必炸</h3>
+      <p>聊天记录被当成项目状态。聊得越久越接近内存爆满，压缩摘要不断失真——状态和对话被混为一谈。</p>
     </div>
     <div class="card">
-      <div class="tag">Output</div>
-      <h3>Final artifacts are unstable</h3>
-      <p>AI emits whole deliverables — 40-page decks, full novels, chart configs. Content, format and
-      references fail together; the only remedy is to regenerate everything.</p>
+      <div class="tag">输出</div>
+      <h3>终态不稳</h3>
+      <p>AI 直接吐完整成品：几十页 PPT、百万字全文、几百行图表配置。内容、格式、引用一起失控，
+      错了只能整个重来。</p>
     </div>
   </div>
 
   <div class="origin-block">
-    <div class="quote">The root cause is one line: <em>we mistook the projection for the object.</em><br>
-    The fix is one line too: <em>keep the body, cast shadows on demand.</em></div>
-    <div class="subnote">Save the origin, project on demand. 一源万影 — the sage establishes images to exhaust meaning. 《易传·系辞》</div>
+    <div class="quote">病根只有一句话：<em>我们把投影当成了对象本身。</em><br>
+    解法也只有一句话：<em>把本源留住，影子按需投影。</em></div>
+    <div class="subnote">一源万影 ·「圣人立象以尽意」——《易传·系辞》 · Save the origin, project on demand.</div>
   </div>
 </section>
 
 <section class="section" id="protocol">
-  <div class="sec-kicker">The protocol</div>
-  <h2 class="sec-title">Not a bigger JSON — a persistent world layer<span class="zh">不是更大的 JSON，而是持久的对象层</span></h2>
-  <p class="sec-lead">2Origin keeps seven kinds of things together. The AI submits only a
-  <strong>semantic transaction</strong> — what changed, what it depends on, what it asserts. A deterministic
-  compiler validates it, applies it, and generates the artifact. Violations are bounced back with the
-  evidence attached; nothing is written unless it passes.</p>
+  <div class="sec-kicker">协议</div>
+  <h2 class="sec-title">不是更大的 JSON，而是持久的对象层<span class="zh">Origin IR</span></h2>
+  <p class="sec-lead">2Origin 同时保存七样东西。AI 只提交<strong>语义事务</strong>——改了什么、依赖什么、断言什么。
+  确定性的编译器校验、落地、生成终态。违规就带着证据退回重写，<strong>一个字节都不写</strong>。</p>
   <div class="two-col">
     <div>
       <div class="pipeline">
-        <div class="flow">Word / CAD / Excel / video / web / chat
-        ↓  import
-        Origin IR — objects · semantics · relations · state · constraints · provenance · limits
-        ↓  context compiler (input side)
-        visual map + object graph + precise excerpts + allowed actions → AI
-        ↓  AI emits a semantic transaction
-        commit compiler (output side)
-        validate constraints → update state → keep evidence → re-project
+        <div class="flow">Word / CAD / Excel / 视频 / 网页 / 对话
+        ↓  导入
+        本象 IR（Origin IR）— 对象 · 语义 · 关系 · 状态 · 约束 · 来源 · 边界
+        ↓  输入侧编译（Context Compiler）
+        视觉地图 + 对象图 + 精确片段 + 可用动作 → AI
+        ↓  AI 输出语义事务
+        输出侧编译（Commit Compiler）
+        校验约束 → 更新状态 → 留存证据 → 重新投影
         ↓
-        PDF / image / text / 3D / UI  (projections, generated on demand)</div>
+        PDF / 图片 / 文字 / 三维 / 界面（按需生成的投影）</div>
       </div>
       <blockquote class="pull">
-        “Chat is only a temporary window onto the origin.
-        Close the chat, switch the model, clear the context — the world is still there.”
-        <span class="who">— docs/01-愿景与定位.md</span>
+        「对话只是操作本象的一个临时窗口。关掉对话、切换模型、清空上下文——世界还在。」
+        <span class="who">——《愿景与定位》</span>
       </blockquote>
     </div>
     <div>
       <div class="chips">
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Objects</h3>
-          <p>real entities with stable IDs — the only thing you can hold onto.</p>
+          <div class="en">七要素</div>
+          <h3>对象</h3>
+          <p>带稳定 ID 的真实实体——唯一能抓住的东西。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Relations</h3>
-          <p>who owns, references, depends on, generates whom.</p>
+          <div class="en">七要素</div>
+          <h3>关系</h3>
+          <p>谁拥有、谁引用、谁依赖、谁生成谁。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>State &amp; time</h3>
-          <p>past, present, change, and the reason for each.</p>
+          <div class="en">七要素</div>
+          <h3>状态与时间</h3>
+          <p>过去、现在、变化，以及每个变化的原因。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Provenance</h3>
-          <p>who created, who modified, what was inferred.</p>
+          <div class="en">七要素</div>
+          <h3>来源与证据</h3>
+          <p>谁创建、谁修改、哪些是推断。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Constraints</h3>
-          <p>what may and may never happen — enforced at commit.</p>
+          <div class="en">七要素</div>
+          <h3>行为与约束</h3>
+          <p>能做什么、不能违反什么——提交时强制执行。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Payloads</h3>
-          <p>native domain data: geometry, formulas, timelines.</p>
+          <div class="en">七要素</div>
+          <h3>领域载荷</h3>
+          <p>各领域原生数据：几何、公式、时间线。</p>
         </div>
         <div class="chip">
-          <div class="en">Seven elements</div>
-          <h3>Limits</h3>
-          <p><strong>what this representation cannot guarantee.</strong> The boundary travels inside the package, not in a README.</p>
+          <div class="en">七要素</div>
+          <h3>边界</h3>
+          <p><strong>这份表示保证不了什么。</strong>边界跟着包走，不是写在 README 里。</p>
         </div>
       </div>
     </div>
@@ -172,159 +172,157 @@
 </section>
 
 <section class="section" id="evidence">
-  <div class="sec-kicker">The evidence</div>
-  <h2 class="sec-title">State tracking, measured — and what it does not claim<span class="zh">只主张状态追踪，且如实报告不主张什么</span></h2>
-  <p class="sec-lead">The claim has been narrowed by experiment to exactly one dimension: <strong>state tracking</strong>.
-  Task: across a 95k-character narrative, who holds the key right now, who learned the secret, which planted threads are still open.</p>
+  <div class="sec-kicker">证据</div>
+  <h2 class="sec-title">状态追踪，实测——以及我们如实不主张什么<span class="zh">Measured, and bounded</span></h2>
+  <p class="sec-lead">对外主张已按实验结果收窄到<strong>一个</strong>维度：状态追踪。考题：在 9.5 万字的长篇叙事里，
+  黑钥匙此刻在谁手里、谁知道了那个秘密、哪些伏笔还没收。</p>
 
   <div class="honesty">
-    <h3>Current framing (A2 ablation, 2026-08-13) — read this before the table below</h3>
-    <p>One line of prompt (A0→A2: "explicitly maintain state") accounts for <strong>+41.3pt</strong> of the state-accuracy
-    gain (p = 3.3×10⁻⁵, significant). Adding the full machinery on top — validator, evidence chain, compiler (A2→A3) —
-    adds only <strong>+2.5pt</strong>, not significant (p = 0.47 / 0.72). <strong>The only surviving categorical claim
-    is structural</strong>: prompts cannot produce evidence chains. A3 gives traceable evidence for <strong>15.0% / 27.5%</strong>
-    of tested fields; every prompt-only baseline stays at <strong>0%</strong>. Full writeup:
-    <a href="https://github.com/dongsheng123132/2origin#readme" target="_blank" rel="noopener">README §5 ablation</a>.</p>
+    <h3>当前口径（A2 消融，2026-08-13）——请先看这段，再看下面那张旧表</h3>
+    <p>只加一句提示词（A0→A2：要求模型显式维护状态）就带来 <strong>+41.3 pt</strong> 的状态准确率提升
+    （p = 3.3×10⁻⁵，显著）。在此之上再加全套机制——校验器、证据链、编译器（A2→A3）——只多带来
+    <strong>+2.5 pt</strong>，不显著（p = 0.47 / 0.72）。<strong>唯一幸存的分类性主张是结构性的</strong>：
+    提示词结构上产不出证据链。A3 对 <strong>15.0% / 27.5%</strong> 的受测字段给出可溯源证据，
+    所有纯提示词基线均为 <strong>0%</strong>。完整论证见
+    <a href="https://github.com/dongsheng123132/2origin#readme" target="_blank" rel="noopener">README §5 消融实验</a>。</p>
   </div>
 
   <table class="data-table">
-    <caption>ShadowBench-W · Run #27 (2026-08-05) · superseded by the A2 ablation above, kept as a tombstone, not a current claim · qwen-plus · 95k chars · n=6 each</caption>
-    <thead><tr><th>W3 state accuracy</th><th>Benxiang</th><th>Bare model</th><th>Vector RAG</th></tr></thead>
+    <caption>ShadowBench-W · Run #27（2026-08-05）· 已被上方 A2 消融取代，作为历史记录留存，不再是当前口径 · qwen-plus · 9.5 万字 · 各 n=6</caption>
+    <thead><tr><th>W3 状态准确率</th><th>本象</th><th>裸模型</th><th>向量 RAG</th></tr></thead>
     <tbody>
-      <tr><td>Score</td><td class="hl">95.8% ± 5.9</td><td>52.1% ± 19.7</td><td>58.3% ± 11.8</td></tr>
-      <tr><td>Permutation test vs. Benxiang</td><td>—</td><td class="hl">p = 0.0024</td><td class="hl">p = 0.0024</td></tr>
+      <tr><td>得分</td><td class="hl">95.8% ± 5.9</td><td>52.1% ± 19.7</td><td>58.3% ± 11.8</td></tr>
+      <tr><td>置换检验 vs 本象</td><td>—</td><td class="hl">p = 0.0024</td><td class="hl">p = 0.0024</td></tr>
     </tbody>
   </table>
 
-  <p class="note"><strong>The unfavourable part first.</strong> Field by field, Benxiang scores <strong>4/6</strong> on
-  <code>black-key.holder</code> — worse than either control arm's 5/6 — and that is exactly the one field recoverable
-  from the prose the arm just wrote. Its whole advantage lives in the two fields where both controls collapse:</p>
+  <p class="note"><strong>先把不利的说在前面。</strong>字段级看，本象在 <code>black-key.holder</code> 上是
+  <strong>4/6，比两条对照臂的 5/6 都差</strong>——而那恰恰是唯一能从近文直接读出来的字段。
+  优势全部集中在两条对照臂同时近乎全灭的那两格：</p>
 
   <table class="data-table">
-    <thead><tr><th>Field</th><th>Bare</th><th>RAG</th><th>Benxiang</th></tr></thead>
+    <thead><tr><th>字段</th><th>裸模型</th><th>RAG</th><th>本象</th></tr></thead>
     <tbody>
-      <tr><td><code>black-key.holder</code> — last handover written in its own prose</td><td>5/6</td><td>5/6</td><td class="dim">4/6</td></tr>
-      <tr><td><code>bai-yao.secret_betrayal</code> — a secret accumulated over dozens of chapters</td><td>1/6</td><td>0/6</td><td class="hl">6/6</td></tr>
-      <tr><td><code>hook:shen-yan-suspicion.status</code> — never stated in any passage at all</td><td>0/6</td><td>0/6</td><td class="hl">6/6</td></tr>
+      <tr><td><code>black-key.holder</code>（最后一次转交就写在自己正文里）</td><td>5/6</td><td>5/6</td><td class="dim">4/6</td></tr>
+      <tr><td><code>bai-yao.secret_betrayal</code>（跨几十章累积的秘密）</td><td>1/6</td><td>0/6</td><td class="hl">6/6</td></tr>
+      <tr><td><code>hook:shen-yan-suspicion.status</code>（从不存在于任何一段文字里）</td><td>0/6</td><td>0/6</td><td class="hl">6/6</td></tr>
     </tbody>
   </table>
 
   <blockquote class="pull">
-    “State you can read back from your own recent prose: retrieval and a bare model both suffice, and Benxiang has no edge.
-    State that must be accumulated across the whole book and is never stated in any one passage: only the state machine answers it.”
+    「能从自己刚写的正文里读出来的状态，检索和裸模型都够用，本象不占便宜；
+    需要跨全书累积、且从不在任何一段文字里被陈述的状态，只有状态机答得出来。」
   </blockquote>
 
   <table class="data-table">
-    <caption>Within-arm, cross-model (Run #19, n=11 each) — the half of the cross-model claim that holds</caption>
-    <thead><tr><th></th><th>qwen-plus</th><th>deepseek-v4-flash</th><th>Permutation test</th></tr></thead>
+    <caption>臂内跨模型（Run #19，各 n=11）——跨模型主张中立住的那一半</caption>
+    <thead><tr><th></th><th>qwen-plus</th><th>deepseek-v4-flash</th><th>置换检验</th></tr></thead>
     <tbody>
-      <tr><td><strong>W3 state accuracy</strong></td><td class="hl">98.9%</td><td class="hl">98.9%</td><td>diff 0.0000 · <strong>p = 1.0000</strong></td></tr>
-      <tr><td><strong>W1 EPC</strong> (prose, lower is better)</td><td>0.20</td><td>0.55</td><td>diff −0.35 · <strong>p = 0.0392</strong></td></tr>
+      <tr><td><strong>W3 状态准确率</strong></td><td class="hl">98.9%</td><td class="hl">98.9%</td><td>均值差 0.0000 · <strong>p = 1.0000</strong></td></tr>
+      <tr><td><strong>W1 EPC</strong>（正文，越低越好）</td><td>0.20</td><td>0.55</td><td>均值差 −0.35 · <strong>p = 0.0392</strong></td></tr>
     </tbody>
   </table>
 
-  <p class="note strong">State-layer correctness is independent of the base model; prose-layer quality is not.
-  That is the property a protocol ought to have: it does not depend on how strong the machine underneath is. And it is 11 against 11 — not an n=1.</p>
+  <p class="note strong">状态层的正确性与底模无关，正文层的质量与底模显著相关。
+  这正是「协议」该有的性质：不依赖底下那台机器有多强。而且是 11 对 11——不是 n=1。</p>
 
   <div class="honesty">
-    <h3>What we do not claim</h3>
+    <h3>我们不主张什么</h3>
     <ul>
-      <li><strong>Not “writes more consistently.”</strong> Prose consistency shows no significant difference from vector RAG (qwen p=0.1852, deepseek p=0.3341).</li>
-      <li><strong>Not “saves tokens” — and no longer “more expensive” either.</strong> At matched conditions: +12.2%, p = 0.5253, not significant.</li>
-      <li><strong>Cross-model holds only halfway.</strong> What holds is within-arm. The control arms on the second model are void and must be re-run.</li>
-      <li><strong>No production adapters, no real users.</strong> The credibility of this project rests on stating its limits precisely.</li>
-      <li><strong>The 75% wall was fake.</strong> The control arms' zero variance was the probe template printing the answer key — our own self-audit found it.</li>
+      <li><strong>不主张「写得更一致」。</strong>正文一致性与向量 RAG 无显著差异（qwen p=0.1852、deepseek p=0.3341）。</li>
+      <li><strong>不主张「更省 Token」——也不再承认「更贵」。</strong>同口径实测 +12.2%，p = 0.5253，不显著。</li>
+      <li><strong>跨模型只成立一半。</strong>立住的是臂内；对照臂在第二个模型上作废，必须重跑。</li>
+      <li><strong>没有生产级适配器，没有真实用户。</strong>这个项目的可信度建立在把边界说清楚上。</li>
+      <li><strong>那堵 75% 的墙是假的。</strong>对照臂的零方差是提示词模板把答案印在了题面上——我们自查抓出来的。</li>
     </ul>
   </div>
 </section>
 
 <section class="section" id="dialects">
-  <div class="sec-kicker">Domain dialects</div>
-  <h2 class="sec-title">One shell, many origins<span class="zh">通用外壳 + 领域方言</span></h2>
-  <p class="sec-lead">One dialect working could be a coincidence. <strong>Two is a protocol.</strong> The same core,
-  essentially unmodified, runs across four domains — domain knowledge lives in <em>data</em> (constraint tables,
-  statute books), not in code. All four dialects together added 4 lines to the core.</p>
+  <div class="sec-kicker">领域方言</div>
+  <h2 class="sec-title">一个外壳，多个本源<span class="zh">通用外壳 + 领域方言</span></h2>
+  <p class="sec-lead">一个方言成功可能是巧合，<strong>两个才是协议</strong>。同一套核心，几乎零改动跑通四个域——
+  领域知识进的是<em>数据</em>（约束表、条文库），不是代码。四个方言合计只给核心加了 4 行。</p>
   <div class="chips">
     <div class="chip">
       <div class="en">Memory</div>
-      <h3>Project state</h3>
-      <p>Chat history committed as world state. A new session resumes in seconds. MCP server, zero deps.</p>
+      <h3>项目状态</h3>
+      <p>聊天历史持续提交为世界状态，新会话秒恢复。MCP Server，零依赖。</p>
     </div>
     <div class="chip">
       <div class="en">Story</div>
-      <h3>Narrative</h3>
-      <p>Characters, secrets, foreshadowing and forbidden zones held across a million-character target without amnesia.</p>
+      <h3>叙事</h3>
+      <p>人物、秘密、伏笔、禁区，目标是百万字不失忆、事务式写作。</p>
     </div>
     <div class="chip">
       <div class="en">Law</div>
-      <h3>Judgment chains</h3>
-      <p>Citation whitelists and sentence recalculation. A 20%-over-limit mitigation is refused on the spot, with basis.</p>
+      <h3>判决依据链</h3>
+      <p>引用白名单 + 量刑复算。自首减 55% 超出法定 40% 上限，当场拒绝，带依据。</p>
     </div>
     <div class="chip">
       <div class="en">xlsx</div>
-      <h3>Spreadsheet dependency graphs</h3>
-      <p>Formula dependencies as relations. “This number is decided by these 10 manual inputs” — Excel itself can’t answer that.</p>
+      <h3>表格依赖链</h3>
+      <p>公式依赖落在协议自带的 relations 上。「这个数由哪 10 个人工录入决定」——Excel 自己答不了。</p>
     </div>
   </div>
+  <p class="note" style="margin-top:18px">四个方言在 <a href="agentteams.html" style="color:var(--gold-deep);font-weight:600">AgentTeams</a> 上共用同一条发证闸门——教材、CAD、小说换领域只换检查器，协议一行没改 →</p>
 
   <div class="two-col" style="margin-top:44px">
     <div>
       <table class="data-table">
-        <caption>Conformance — the line that makes this a protocol, not a library</caption>
-        <thead><tr><th></th><th>Vectors</th></tr></thead>
+        <caption>一致性测试集——「协议」与「一个库」的分界线</caption>
+        <thead><tr><th></th><th>向量</th></tr></thead>
         <tbody>
-          <tr><td>Language-neutral test vectors (data, not code)</td><td class="hl">68 / 68</td></tr>
-          <tr><td>JavaScript reference implementation</td><td>68 / 68</td></tr>
-          <tr><td>Python second implementation (~250 lines, zero deps)</td><td>60 / 60 core</td></tr>
-          <tr><td>Reference-implementation dependencies</td><td>0</td></tr>
+          <tr><td>语言无关的测试向量（数据，不是代码）</td><td class="hl">68 / 68</td></tr>
+          <tr><td>JavaScript 参考实现</td><td>68 / 68</td></tr>
+          <tr><td>Python 第二实现（约 250 行，零依赖）</td><td>60 / 60 core</td></tr>
+          <tr><td>参考实现第三方依赖</td><td>0</td></tr>
         </tbody>
       </table>
-      <p class="note">Any implementation that writes a small adapter can prove conformance on the spot —
-      the standard is the 68 vectors, not the name.</p>
+      <p class="note">任何实现只要写一个几十行的适配器就能当场自证合规——
+      标准是那 68 条向量，不是「本象」这两个字。</p>
     </div>
     <div class="honesty">
-      <h3>Why “protocol” and not “library”</h3>
-      <p style="margin-top:10px">An implementation passing its own tests proves nothing about a protocol.
-      The mutation check deliberately breaks each protocol promise and watches <em>who</em> catches it.
-      Promises caught only by the self-test are coverage gaps — the protocol guarantees only what the vectors pin down.</p>
+      <h3>为什么叫「协议」而不是「一个库」</h3>
+      <p style="margin-top:10px">一份实现自己跑通自己的测试，证明不了协议存在。变异检查故意打坏每一条协议承诺，
+      看<em>谁</em>抓得到——只被自测抓到的就是覆盖缺口。协议只保证向量钉住的部分。</p>
     </div>
   </div>
 </section>
 
 <section class="section" id="challenge">
-  <div class="sec-kicker">The hardest test</div>
-  <h2 class="sec-title">The White Drum Challenge<span class="zh">白鼓挑战</span></h2>
-  <p class="sec-lead">The longest novel ever written by a human is <strong>Venmurasu</strong> — “the white drum” in
-  Tamil — 26 volumes, ~22,400 pages, one person, six and a half years. AI now challenges that record, with one
-  difficulty a human author never faced: <strong>the world state of every chapter must be verifiable.</strong></p>
+  <div class="sec-kicker">最难的一场考试</div>
+  <h2 class="sec-title">白鼓挑战<span class="zh">The White Drum Challenge</span></h2>
+  <p class="sec-lead">人类最长的长篇小说叫 <strong>Venmurasu</strong>（泰米尔语「白鼓」）——26 卷，约 22,400 页，
+  一个人，写了六年半。现在 AI 要挑战这个纪录，但我们给自己加了一个人类作者不需要面对的难度：
+  <strong>每一章的世界状态，都必须可验证。</strong></p>
   <div class="milestones">
-    <div class="milestone"><div class="dist">now</div><h3 id="serials-headline">Serials running</h3><p id="serials-detail">Loading stats.json…</p></div>
-    <div class="milestone"><div class="dist">next</div><h3>100k characters</h3><p>first public milestone</p></div>
-    <div class="milestone"><div class="dist">then</div><h3>1,000k characters</h3><p>a million without amnesia</p></div>
-    <div class="milestone"><div class="dist">goal</div><h3>Beyond 22,400 pages</h3><p>beating the human record, verifiably</p></div>
+    <div class="milestone"><div class="dist">现在</div><h3 id="serials-headline">连载在跑</h3><p id="serials-detail">正在读取 stats.json…</p></div>
+    <div class="milestone"><div class="dist">下一步</div><h3>10 万字</h3><p>第一个公开里程碑</p></div>
+    <div class="milestone"><div class="dist">再然后</div><h3>100 万字</h3><p>百万字不失忆</p></div>
+    <div class="milestone"><div class="dist">目标</div><h3>破 22,400 页</h3><p>超越人类纪录，且全程可验证</p></div>
   </div>
-  <p class="note" style="margin-top:22px">drift-rate — the model’s rate of misremembering prior values — last measured at 8.3%
-  (2026-08-06; run id not retained), not a live metric. Every chapter: prose + world state + git evidence chain.
-  <a href="challenge.html" style="color:var(--gold-deep);font-weight:600">Read the rules →</a></p>
+  <p class="note" style="margin-top:22px">drift-rate（模型记错前值率）：上次实测 8.3%（2026-08-06；Run 编号未留存），非实时指标。
+  每章：正文 + 世界状态 + git 证据链。 <a href="challenge.html" style="color:var(--gold-deep);font-weight:600">看挑战规则 →</a></p>
   <script>
   fetch('stats.json').then(function (r) { return r.json() }).then(function (s) {
     var n = s.serials.length
-    var parts = s.serials.map(function (x) { return '《' + x.title + '》' + x.chapters_verified + ' ch' })
-    document.getElementById('serials-headline').textContent = n + ' serials running'
-    document.getElementById('serials-detail').textContent = parts.join(' · ') + ' · state open-source, verifiable'
+    var parts = s.serials.map(function (x) { return '《' + x.title + '》' + x.chapters_verified + ' 章' })
+    document.getElementById('serials-headline').textContent = n + ' 部连载在跑'
+    document.getElementById('serials-detail').textContent = parts.join(' · ') + ' · 状态开源可验证'
   }).catch(function () {})
   </script>
 </section>
 
 <section class="section tight" id="roadmap">
-  <div class="sec-kicker">Where this goes</div>
-  <h2 class="sec-title">A file in the age of AI<span class="zh">AI 时代的文件</span></h2>
-  <p class="sec-lead">If this holds, a “file” should no longer be a <code>.docx</code> or a <code>.pdf</code>,
-  but an <strong>origin package</strong> that can be opened, seen, located, modified and re-verified.
-  Humans read projections. AI edits the origin. The system proves the edit was correct.</p>
+  <div class="sec-kicker">往哪里去</div>
+  <h2 class="sec-title">AI 时代的文件<span class="zh">The origin package</span></h2>
+  <p class="sec-lead">如果这条路走通，AI 时代的「文件」不该再是 <code>.docx</code> 或 <code>.pdf</code>，
+  而应该是一个<strong>本象包</strong>——能被打开、被看见、被定位、被修改、被复验。
+  人看投影，AI 改本象，系统证明改对了。</p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="https://github.com/dongsheng123132/2origin" target="_blank" rel="noopener">Star &amp; verify on GitHub</a>
-    <a class="btn btn-ghost" href="manifesto.html" style="border-color:var(--gold);color:var(--gold-deep)">Read the full manifesto</a>
+    <a class="btn btn-primary" href="https://github.com/dongsheng123132/2origin" target="_blank" rel="noopener">GitHub 上验证</a>
+    <a class="btn btn-ghost" href="manifesto.html" style="border-color:var(--gold);color:var(--gold-deep)">读完整宣言</a>
   </div>
 </section>
 
@@ -332,27 +330,28 @@
   <div class="footer-inner">
     <div>
       <div class="brand-line">2Origin <span class="zh">本象协议</span></div>
-      <p>Save the origin, project on demand.<br>「圣人立象以尽意」——《易传·系辞》</p>
+      <p>保存本象，按需投影。<br>「圣人立象以尽意」——《易传·系辞》</p>
     </div>
     <div>
-      <h4>Protocol</h4>
-      <a href="manifesto.html">Manifesto</a>
-      <a href="https://github.com/dongsheng123132/2origin/tree/main/docs" target="_blank" rel="noopener">Docs</a>
-      <a href="https://github.com/dongsheng123132/2origin/tree/main/spec/conformance" target="_blank" rel="noopener">Conformance</a>
+      <h4>协议</h4>
+      <a href="manifesto.html">宣言</a>
+      <a href="https://github.com/dongsheng123132/2origin/tree/main/docs" target="_blank" rel="noopener">文档</a>
+      <a href="https://github.com/dongsheng123132/2origin/tree/main/spec/conformance" target="_blank" rel="noopener">一致性测试集</a>
     </div>
     <div>
-      <h4>Project</h4>
-      <a href="zh/blog/cad-ai-audit.html">Blog: CAD AI Drawing Audit <span style="opacity:.6">(中文)</span></a>
+      <h4>项目</h4>
+      <a href="blog/cad-ai-audit.html">CAD AI 图纸审计</a>
       <a href="https://github.com/dongsheng123132/2origin" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="challenge.html">White Drum Challenge</a>
+      <a href="challenge.html">白鼓挑战</a>
       <a href="https://github.com/dongsheng123132/2origin/blob/main/README.md" target="_blank" rel="noopener">README</a>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="in">
-      <span>© 2026 2Origin Protocol · Apache-2.0</span>
-      <span>Last updated <time datetime="2026-12-14">2026-12-14</time></span>
+      <span>© 2026 2Origin 协议 · Apache-2.0</span>
+      <span>最后更新 <time datetime="2026-12-14">2026-12-14</time></span>
       <span>本象协议 · Benxiang · Origin IR</span>
+      <span>作者：<a href="https://www.hequbing.com/about">贺去病（He Fangsheng）</a> · <a href="mailto:hefangsheng@gmail.com">hefangsheng@gmail.com</a></span>
     </div>
   </div>
 </footer>
