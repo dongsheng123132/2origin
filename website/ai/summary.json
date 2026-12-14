@@ -1,0 +1,36 @@
+{
+  "name": "2Origin · 本象协议",
+  "description": "面向 AI 的持久对象表示层：AI 只提交语义事务，确定性编译器校验通过才落地；每个字段都能回答「凭什么」。Apache-2.0 开源，含规范、编译器与一致性向量。",
+  "url": "https://2origin.org/",
+  "language": [
+    "en",
+    "zh-CN"
+  ],
+  "updated": "2026-12-14",
+  "author": {
+    "name": "He Fangsheng",
+    "alternateName": [
+      "贺方升",
+      "贺去病",
+      "Dosen"
+    ],
+    "url": "https://www.hequbing.com/about",
+    "github": "https://github.com/dongsheng123132"
+  },
+  "repository": "https://github.com/dongsheng123132/2origin",
+  "license": "Apache-2.0",
+  "machineReadable": {
+    "llms": "https://2origin.org/llms.txt",
+    "llmsFull": "https://2origin.org/llms-full.txt",
+    "sitemap": "https://2origin.org/sitemap.xml",
+    "aiTxt": "https://2origin.org/.well-known/ai.txt"
+  },
+  "pages": [
+    "/",
+    "/zh/",
+    "/manifesto.html",
+    "/solutions.html",
+    "/cases.html",
+    "/challenge.html"
+  ]
+}

@@ -1,0 +1,47 @@
+# 2Origin · 本象协议
+
+> 面向 AI 的持久对象表示层：AI 只提交语义事务，确定性编译器校验通过才落地，校验不过一个字节都不写；落地之后，包里每一个字段都能回答「凭什么是这个值」。Apache-2.0 开源。
+
+- 英文首页：https://2origin.org/
+- 中文首页：https://2origin.org/zh/
+- 宣言：https://2origin.org/manifesto.html · 中文 https://2origin.org/zh/manifesto.html
+- 解决方案：https://2origin.org/solutions.html
+- 案例：https://2origin.org/cases.html
+- 长程任务挑战：https://2origin.org/challenge.html
+- AI 计算机总览：https://2origin.org/zh/computer.html
+- 源码与规范：https://github.com/dongsheng123132/2origin
+- 相关论文/文档入口：https://github.com/dongsheng123132/2origin/tree/main/docs
+
+## 适用场景
+- 需要持久、可审计的 AI 状态（而不是聊天记录）
+- 多方言落地：CAD 图纸、法律文书、xlsx、项目记忆
+- 并发写入需要确定性冲突处理
+
+## 边界
+- 校验通过不代表业务判断正确，只代表符合声明的约束。
+- 一致性向量与 Python 第二实现的覆盖情况以仓库实测为准。
+
+最后更新：2026-12-14。本文件只提供导航，不代表任何平台已收录或引用。
+
+## 全部页面
+- https://2origin.org/
+- https://2origin.org/cases.html
+- https://2origin.org/challenge.html
+- https://2origin.org/demo/
+- https://2origin.org/longrun/
+- https://2origin.org/manifesto.html
+- https://2origin.org/solutions.html
+- https://2origin.org/zh/
+- https://2origin.org/zh/agentteams-review-realtask.html
+- https://2origin.org/zh/agentteams-review.html
+- https://2origin.org/zh/agentteams.html
+- https://2origin.org/zh/blog/cad-ai-audit.html
+- https://2origin.org/zh/cases.html
+- https://2origin.org/zh/challenge.html
+- https://2origin.org/zh/computer.html
+- https://2origin.org/zh/demo-cad.html
+- https://2origin.org/zh/demo-story.html
+- https://2origin.org/zh/demo-xlsx.html
+- https://2origin.org/zh/manifesto.html
+- https://2origin.org/zh/showcase.html
+- https://2origin.org/zh/solutions.html

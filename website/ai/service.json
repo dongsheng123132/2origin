@@ -1,0 +1,16 @@
+{
+  "name": "2Origin Protocol",
+  "description": "An open protocol and reference implementation for persistent AI object state with deterministic validation.",
+  "url": "https://2origin.org/",
+  "capabilities": [
+    "语义事务提交与确定性校验",
+    "字段级溯源（每个值可回答凭什么）",
+    "并发版本冲突拒绝",
+    "多方言（CAD / 法律 / xlsx / 项目记忆）",
+    "零依赖参考实现与一致性向量"
+  ],
+  "contact": {
+    "email": "hefangsheng@gmail.com",
+    "github": "https://github.com/dongsheng123132/2origin"
+  }
+}
