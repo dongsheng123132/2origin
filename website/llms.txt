@@ -2,22 +2,26 @@
 
 > 面向 AI 的持久对象表示层：AI 只提交语义事务，确定性编译器校验通过才落地，校验不过一个字节都不写；落地之后，包里每一个字段都能回答「凭什么是这个值」。Apache-2.0 开源。
 
-- 英文首页：https://2origin.org/
-- 中文首页：https://2origin.org/zh/
-- 宣言：https://2origin.org/manifesto.html · 中文 https://2origin.org/zh/manifesto.html
-- 解决方案：https://2origin.org/solutions.html
-- 案例：https://2origin.org/cases.html
-- 长程任务挑战：https://2origin.org/challenge.html
-- AI 计算机总览：https://2origin.org/zh/computer.html
-- 源码与规范：https://github.com/dongsheng123132/2origin
-- 相关论文/文档入口：https://github.com/dongsheng123132/2origin/tree/main/docs
+## 页面
+
+- [English homepage](https://2origin.org/): 2Origin Protocol — from shadow to origin
+- [中文首页](https://2origin.org/zh/): 本象协议 · 从影子回到本源
+- [宣言](https://2origin.org/manifesto.html) / [中文宣言](https://2origin.org/zh/manifesto.html): 为什么要有持久对象层
+- [解决方案](https://2origin.org/solutions.html): 适用场景与落地方式
+- [案例](https://2origin.org/cases.html): 已跑通的实际用法
+- [长程任务挑战](https://2origin.org/challenge.html): 公开的长程 AI 任务
+- [AI 计算机总览](https://2origin.org/zh/computer.html): 本源计算架构的整体图
+- [源码与规范](https://github.com/dongsheng123132/2origin): Apache-2.0 参考实现
+- [docs 目录](https://github.com/dongsheng123132/2origin/tree/main/docs): 规范与一致性向量
 
 ## 适用场景
+
 - 需要持久、可审计的 AI 状态（而不是聊天记录）
 - 多方言落地：CAD 图纸、法律文书、xlsx、项目记忆
 - 并发写入需要确定性冲突处理
 
 ## 边界
+
 - 校验通过不代表业务判断正确，只代表符合声明的约束。
 - 一致性向量与 Python 第二实现的覆盖情况以仓库实测为准。
 
