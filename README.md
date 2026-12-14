@@ -2,6 +2,8 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
+本项目的官网卡片：[本象协议 · 2Origin](https://www.hequbing.com/#p-benxiang)
+
 [![官网 2origin.org](https://img.shields.io/badge/官网-2origin.org-blue)](https://2origin.org)
 [![CI](https://github.com/dongsheng123132/2origin/actions/workflows/ci.yml/badge.svg)](https://github.com/dongsheng123132/2origin/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
@@ -196,3 +198,13 @@ Docs are primarily in Chinese with bilingual terminology.
 宣传措辞纪律：`novels/` 内容应称为「公开可验证、非商用」，不得称为 open source。
 
 **Apache-2.0**（见 [LICENSE](LICENSE)）。示例与测试语料按 docs/07 的约定分别采用 MIT 与 CC0——语料由世界规格构造生成，不含第三方版权文本。详见 [07-开源与商业](docs/07-开源与商业.md)。
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [2Origin Computer 本源计算架构](https://github.com/dongsheng123132/2origin-computer): 围绕状态持久化、动作迁移和经验积累探索长程 AI 计算机。开放架构草案、实验记录与长程任务挑战。
+- [影核 · ActionParity](https://github.com/dongsheng123132/action-parity): 让 GUI、CLI、MCP 与 API 调用同一个无界面动作核心。开放规范、SDK 与可执行示例一起维护。
+- [任务护照 · Task Passport](https://github.com/dongsheng123132/task-passport): 把目标、当前状态、验证事实与下一步带到 Claude、Codex 等工具。支持任务打包和版本冲突检测。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-benxiang)。
